@@ -1,0 +1,1 @@
+[KeyCut](https://github.com/roypadina/KeyCut) · [Website](https://apps.roypadina.synology.me/apps/keycut/) · MIT © Roy Padina · [More Mac apps](https://apps.roypadina.synology.me/) · [Support on Ko-fi ☕](https://ko-fi.com/roypadina)
